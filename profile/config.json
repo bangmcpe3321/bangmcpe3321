@@ -1,0 +1,75 @@
+{
+  "username": "bangmcpe3321",
+  "name": "HEXA",
+  "role": "IT student · Vibe coder · Cybersecurity learner",
+  "location": "",
+  "photo": {
+    "path": "profile/assets/portrait.png",
+    "crop": { "left": 180, "top": 142, "width": 750, "height": 750 },
+    "background": "#ff6699",
+    "backgroundTolerance": 0
+  },
+  "about": [
+    { "message": "build sp2recomp · experimental Splatoon 2 PC research", "date": "2026-12-13" },
+    { "message": "learn cybersecurity · keep building real things", "date": "", "dateLabel": "learning / undated" },
+    { "message": "publish docquyen · a browser-based economic simulation", "date": "2026-11-08" },
+    { "message": "join GitHub · begin the public commit history", "date": "2021-12-17" }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "sp2recomp",
+      "url": "https://github.com/bangmcpe3321/sp2recomp",
+      "description": "Experimental Splatoon 2 PC research through static recompilation.",
+      "language": "C++",
+      "tags": ["recompilation", "research", "experimental"]
+    },
+    {
+      "name": "Adruino-Dual-Axis-Solar-Tracker",
+      "url": "https://github.com/bangmcpe3321/Adruino-Dual-Axis-Solar-Tracker",
+      "description": "A dual-axis solar tracking project built with Arduino.",
+      "language": "C++",
+      "tags": ["arduino", "hardware", "solar"]
+    },
+    {
+      "name": "docquyen",
+      "url": "https://github.com/bangmcpe3321/docquyen",
+      "description": "A Vietnamese economic simulation in a single HTML file.",
+      "language": "HTML",
+      "tags": ["simulation", "browser", "education"]
+    },
+    {
+      "name": "mln",
+      "url": "https://github.com/bangmcpe3321/mln",
+      "description": "Interactive Vietnamese lessons on matter and motion in philosophy.",
+      "language": "HTML",
+      "tags": ["interactive", "education", "web"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/bangmcpe3321" },
+    { "name": "Email", "icon": "mail", "url": "mailto:nlbang2014@gmail.com" }
+  ],
+  "animationSeconds": 12,
+  "themes": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "secondary": "#7A5E5A", "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "secondary": "#A98F8B", "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  },
+  "sources": {
+    "profile": "https://github.com/bangmcpe3321",
+    "readme": "https://github.com/bangmcpe3321/bangmcpe3321/blob/main/README.md",
+    "pages": "https://bangmcpe3321.github.io/",
+    "notes": "HEXA confirmed by owner. Only GitHub and Email are displayed; email supplied by owner, location remains blank. GitHub join date is not a claim about when coding began. Learning date is unknown. About dates reference public push dates, not independently verified shipping dates. Descriptions and tags are editorial summaries of public repositories."
+  }
+}
