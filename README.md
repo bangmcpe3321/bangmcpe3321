@@ -17,16 +17,16 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
-  <img src="profile/cards/stats-light.svg" alt="Public GitHub activity — SAMPLE, illustrative numbers" width="49%">
+  <img src="profile/cards/stats-light.svg" alt="Public GitHub activity" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
-  <img src="profile/cards/languages-light.svg" alt="Language byte shares — SAMPLE" width="49%">
+  <img src="profile/cards/languages-light.svg" alt="Language byte shares" width="49%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
-  <img src="profile/cards/streak-light.svg" alt="Public contribution year and longest streak — SAMPLE" width="100%">
+  <img src="profile/cards/streak-light.svg" alt="Public contribution year and longest streak" width="100%">
 </picture>
 
 <picture>
@@ -68,7 +68,7 @@
   <img src="profile/cards/footer-light.svg" alt="Everything up-to-date. Keep building." width="100%">
 </picture>
 
-> **SAMPLE DATA:** Activity, language and streak cards contain illustrative numbers, not this account’s statistics. The scheduled workflow replaces them with public GitHub data.
+> Public GitHub data fetched 2026-12-20. Contribution figures cover 2025-12-14–2026-12-20; stars, repositories and followers are current totals.
 
 <details>
 <summary>How these cards work</summary>
