@@ -107,6 +107,19 @@ test('README selects both themes and links every project and social card separat
   assert.equal((readme.match(/width="49%"/g) || []).length, 8);
   assert.doesNotMatch(readme, /Instagram|LinkedIn|width="23%"/);
   assert.equal((readme.match(/<img [^>]*alt="[^"]+"/g) || []).length, 14);
+  for (const [picture] of readme.matchAll(/<picture>[\s\S]*?<\/picture>/g)) {
+    assert.ok(!picture.includes('\n'), 'pictures must remain single-line inline HTML for GitHub Markdown');
+  }
+  const rows = readme.split(/\r?\n/).filter(line => line.startsWith('<p>'));
+  assert.equal(rows.length, 4, 'stats, two project pairs and social links have explicit rows');
+  for (const row of rows) {
+    assert.equal((row.match(/<picture>/g) || []).length, 2);
+    assert.ok(row.endsWith('</p>'));
+  }
+  for (const anchor of readme.matchAll(/<a href="[^"]+">(<picture>[^\n]+?<\/picture>)<\/a>/g)) {
+    assert.match(anchor[1], /<source [^>]+><img /, 'dark source and fallback stay within the linked picture');
+  }
+  assert.equal([...readme.matchAll(/<a href="[^"]+"><picture>[^\n]+?<\/picture><\/a>/g)].length, 6);
   const config = JSON.parse(await readFile(path.join(root, 'profile/config.json'), 'utf8'));
   assert.deepEqual(config.links.map(link => link.name), ['GitHub', 'Email']);
 });
