@@ -22,7 +22,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="Everything up-to-date. Keep building." width="100%"></picture>
 
-> Public GitHub data fetched 2026-12-31. Contribution figures cover 2025-12-28–2026-12-31; stars, repositories and followers are current totals.
+> Public GitHub data fetched 2027-01-01. Contribution figures cover 2025-12-28–2027-01-01; stars, repositories and followers are current totals.
 
 <details>
 <summary>How these cards work</summary>
